@@ -4,7 +4,9 @@ A live "what-if" web app for retail demand planning: adjust price, discount,
 inventory, category, region, weather, season, and promotion status, and get
 an instant demand estimate — powered by a trained XGBoost model.
 
-![screenshot placeholder — add your own]
+<img width="1536" height="832" alt="Screenshot" src="https://github.com/user-attachments/assets/154fc400-9526-44ab-891b-4b2be0c6aa76" />
+
+
 
 ---
 
