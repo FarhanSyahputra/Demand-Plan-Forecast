@@ -1,0 +1,165 @@
+{
+  "model_name": "XGBoost (scenario simulator)",
+  "feature_columns": [
+    "Price",
+    "Discount",
+    "Inventory Level",
+    "Competitor Pricing",
+    "Promotion",
+    "Epidemic",
+    "Month",
+    "DayOfWeek",
+    "IsWeekend",
+    "Month_sin",
+    "Month_cos",
+    "DOW_sin",
+    "DOW_cos",
+    "Category_Clothing",
+    "Category_Electronics",
+    "Category_Furniture",
+    "Category_Groceries",
+    "Category_Toys",
+    "Region_East",
+    "Region_North",
+    "Region_South",
+    "Region_West",
+    "Weather Condition_Cloudy",
+    "Weather Condition_Rainy",
+    "Weather Condition_Snowy",
+    "Weather Condition_Sunny",
+    "Seasonality_Autumn",
+    "Seasonality_Spring",
+    "Seasonality_Summer",
+    "Seasonality_Winter"
+  ],
+  "test_metrics": {
+    "MAE": 20.043676376342773,
+    "RMSE": 27.103760450653454,
+    "R2": 0.6358831524848938,
+    "MAPE%": 29.746077107510228
+  },
+  "input_fields": {
+    "Price": {
+      "type": "number",
+      "min": 4.74,
+      "max": 228.03,
+      "default": 67.7,
+      "step": 0.5
+    },
+    "Discount": {
+      "type": "number",
+      "min": 0.0,
+      "max": 25.0,
+      "default": 9,
+      "step": 1
+    },
+    "Inventory Level": {
+      "type": "number",
+      "min": 0.0,
+      "max": 2267.0,
+      "default": 301,
+      "step": 10
+    },
+    "Competitor Pricing": {
+      "type": "number",
+      "min": 4.29,
+      "max": 261.22,
+      "default": 69.5,
+      "step": 0.5
+    },
+    "Promotion": {
+      "type": "select",
+      "options": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    "Epidemic": {
+      "type": "select",
+      "options": [
+        0,
+        1
+      ],
+      "default": 0
+    },
+    "Category": {
+      "type": "select",
+      "options": [
+        "Clothing",
+        "Electronics",
+        "Furniture",
+        "Groceries",
+        "Toys"
+      ],
+      "default": "Clothing"
+    },
+    "Region": {
+      "type": "select",
+      "options": [
+        "East",
+        "North",
+        "South",
+        "West"
+      ],
+      "default": "East"
+    },
+    "Weather Condition": {
+      "type": "select",
+      "options": [
+        "Cloudy",
+        "Rainy",
+        "Snowy",
+        "Sunny"
+      ],
+      "default": "Cloudy"
+    },
+    "Seasonality": {
+      "type": "select",
+      "options": [
+        "Autumn",
+        "Spring",
+        "Summer",
+        "Winter"
+      ],
+      "default": "Autumn"
+    },
+    "Month": {
+      "type": "select",
+      "options": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "default": 6
+    },
+    "DayOfWeek": {
+      "type": "select",
+      "options": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "default": 0
+    }
+  },
+  "categorical_columns_onehot": [
+    "Category",
+    "Region",
+    "Weather Condition",
+    "Seasonality"
+  ]
+}
